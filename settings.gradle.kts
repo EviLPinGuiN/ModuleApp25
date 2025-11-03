@@ -21,4 +21,10 @@ dependencyResolutionManagement {
 
 rootProject.name = "ModuleApp25"
 include(":app")
- 
+include(":core")
+include(":feature")
+
+include(":feature:home")
+include(":feature:profile")
+include(":feature:profile:api")
+include(":feature:profile:impl")
